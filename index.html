@@ -1,0 +1,130 @@
+export default function LeonRyanBrandPage() { return ( <div className="min-h-screen bg-black text-white font-sans"> {/* Hero Section */} <section className="flex flex-col items-center justify-center text-center py-24 px-6 bg-gradient-to-b from-black to-gray-900"> <div className="w-32 h-32 rounded-full border-4 border-cyan-400 flex items-center justify-center text-5xl font-bold shadow-2xl shadow-cyan-500/30"> LR </div>
+
+<h1 className="text-5xl md:text-7xl font-extrabold mt-8 tracking-wide">
+      LEON <span className="text-cyan-400">RYAN</span>
+    </h1>
+
+    <p className="mt-6 text-lg md:text-2xl text-gray-300 max-w-2xl">
+      Digital Creator • Tech Enthusiast • Future Brand Builder
+    </p>
+
+    <p className="mt-4 text-gray-400 max-w-xl">
+      Building a powerful online identity through technology, creativity, and modern digital culture.
+    </p>
+
+    <div className="mt-8 flex gap-4 flex-wrap justify-center">
+      <button className="px-6 py-3 bg-cyan-500 hover:bg-cyan-400 rounded-2xl text-black font-semibold transition">
+        Follow Leon
+      </button>
+
+      <button className="px-6 py-3 border border-cyan-500 rounded-2xl hover:bg-cyan-500/10 transition">
+        View Projects
+      </button>
+    </div>
+  </section>
+
+  {/* About Section */}
+  <section className="py-20 px-6 max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+    <div>
+      <h2 className="text-4xl font-bold mb-6 text-cyan-400">About Leon Ryan</h2>
+
+      <p className="text-gray-300 leading-8 text-lg">
+        Leon Ryan is a modern digital creator focused on technology, online branding, and Gen Z internet culture.
+        Passionate about innovation, design, and AI-driven ideas, Leon is building a unique personal brand designed for the future.
+      </p>
+
+      <p className="text-gray-400 mt-6 leading-8">
+        From tech content to creative projects, the mission is simple:
+        <span className="text-cyan-400 font-semibold"> Think Smart. Move Fast.</span>
+      </p>
+    </div>
+
+    <div className="bg-gray-900 rounded-3xl p-8 border border-cyan-500/20 shadow-xl shadow-cyan-500/10">
+      <h3 className="text-2xl font-bold mb-6">Quick Facts</h3>
+
+      <div className="space-y-4 text-gray-300">
+        <div className="flex justify-between border-b border-gray-700 pb-2">
+          <span>Name</span>
+          <span className="text-cyan-400">Leon Ryan</span>
+        </div>
+
+        <div className="flex justify-between border-b border-gray-700 pb-2">
+          <span>Industry</span>
+          <span>Technology</span>
+        </div>
+
+        <div className="flex justify-between border-b border-gray-700 pb-2">
+          <span>Style</span>
+          <span>Luxury Tech</span>
+        </div>
+
+        <div className="flex justify-between border-b border-gray-700 pb-2">
+          <span>Focus</span>
+          <span>AI • Branding • Content</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {/* Skills Section */}
+  <section className="py-20 bg-gray-950 px-6">
+    <div className="max-w-6xl mx-auto">
+      <h2 className="text-4xl font-bold text-center text-cyan-400 mb-14">
+        Skills & Vision
+      </h2>
+
+      <div className="grid md:grid-cols-3 gap-8">
+        {[
+          {
+            title: 'Tech Content',
+            desc: 'Creating modern and engaging tech-related content for social media.',
+          },
+          {
+            title: 'AI & Innovation',
+            desc: 'Exploring the future of artificial intelligence and automation.',
+          },
+          {
+            title: 'Personal Branding',
+            desc: 'Building a strong online identity with style and creativity.',
+          },
+        ].map((item, index) => (
+          <div
+            key={index}
+            className="bg-black border border-cyan-500/20 rounded-3xl p-8 hover:scale-105 transition duration-300 shadow-lg shadow-cyan-500/10"
+          >
+            <h3 className="text-2xl font-bold mb-4 text-cyan-300">{item.title}</h3>
+            <p className="text-gray-400 leading-7">{item.desc}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  {/* Socials */}
+  <section className="py-20 px-6 max-w-5xl mx-auto text-center">
+    <h2 className="text-4xl font-bold text-cyan-400 mb-10">Connect With Leon</h2>
+
+    <div className="grid md:grid-cols-3 gap-6">
+      {[
+        '@leon_ryan',
+        '@therealleonryan',
+        '@leonryan.tech',
+      ].map((social, index) => (
+        <div
+          key={index}
+          className="bg-gray-900 rounded-2xl p-6 border border-cyan-500/20 hover:border-cyan-400 transition"
+        >
+          <p className="text-xl font-semibold text-cyan-300">{social}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  {/* Footer */}
+  <footer className="border-t border-gray-800 py-10 text-center text-gray-500">
+    <p>© 2026 Leon Ryan. All rights reserved.</p>
+    <p className="mt-2 text-cyan-400">Think Smart. Move Fast.</p>
+  </footer>
+</div>
+
+) }
